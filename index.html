@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firew Thomas | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --card-bg: #16161a;
+            --primary: #00d4ff; /* Electric Blue */
+            --secondary: #7000ff; /* Design Purple */
+            --text: #f0f0f0;
+            --text-dim: #a0a0a0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg); 
+            color: var(--text); 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            background: rgba(10, 10, 12, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 100;
+        }
+        .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -1px; }
+        .logo span { color: var(--primary); }
+
+        /* --- Hero Section --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            min-height: 90vh;
+            padding: 0 10%;
+            gap: 50px;
+        }
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-size: 4rem; line-height: 1.1; margin-bottom: 1rem; }
+        .hero-text p { font-size: 1.2rem; color: var(--text-dim); margin-bottom: 2rem; max-width: 500px;}
+        
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        .profile-wrapper {
+            width: 350px;
+            height: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid var(--primary);
+            box-shadow: 0 20px 50px rgba(0, 212, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+        .profile-wrapper:hover { transform: translateY(-10px); }
+        .profile-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* --- Skills Section --- */
+        .section { padding: 80px 10%; }
+        .section-title { font-size: 2.5rem; margin-bottom: 3rem; text-align: center; }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-bottom: 3px solid transparent;
+            transition: 0.3s;
+        }
+        .skill-card:hover { 
+            border-bottom: 3px solid var(--primary); 
+            transform: translateY(-5px);
+        }
+        .skill-card h3 { color: var(--primary); margin-bottom: 10px; font-family: 'Fira Code', monospace;}
+        .skill-card p { font-size: 0.9rem; color: var(--text-dim); }
+
+        /* --- Stats/Info Bar --- */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            padding: 40px;
+            border-radius: 20px;
+            margin: 20px 0;
+        }
+        .stat-item h2 { font-size: 2.5rem; }
+        .stat-item p { font-weight: 600; text-transform: uppercase; font-size: 0.8rem;}
+
+        /* --- Footer --- */
+        footer { text-align: center; padding: 50px; color: var(--text-dim); border-top: 1px solid #333; }
+
+        @media (max-width: 900px) {
+            .hero { flex-direction: column-reverse; text-align: center; padding-top: 50px; }
+            .hero-text h1 { font-size: 2.5rem; }
+            .profile-wrapper { width: 280px; height: 350px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">FIREW<span>.THOMAS</span></div>
+        <div class="contact-btn" style="color: var(--primary); font-weight: 600; cursor: pointer;">Available for Projects</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>Hardware Heart, <br><span style="color: var(--primary)">Software Soul.</span></h1>
+            <p>21-year-old Electrical & Computer Engineering student at <b>Dire Dawa University</b>. Building high-performance apps and elegant visual designs.</p>
+            <button style="background: var(--primary); color: #000; border: none; padding: 15px 30px; border-radius: 8px; font-weight: 800; cursor: pointer;">DOWNLOAD CV</button>
+        </div>
+        <div class="hero-image">
+            <div class="profile-wrapper">
+                <!-- IMPORTANT: Place your photo in the same folder as this file and name it 'profile.jpg' -->
+                <img src="IMG_0818.jpg" alt="Firew Thomas">
+            </div>
+        </div>
+    </header>
+
+    <div class="section">
+        <div class="stats">
+            <div class="stat-item"><h2>2nd</h2><p>Year Engineering</p></div>
+            <div class="stat-item"><h2>10+</h2><p>Tech Stacks</p></div>
+            <div class="stat-item"><h2>DDU</h2><p>University</p></div>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">My Currently Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>01. Engineering</h3>
+                <p>C++, Java, Electrical Systems, Computer Architecture.</p>
+            </div>
+            <div class="skill-card">
+                <h3>02. Web Dev</h3>
+                <p>JavaScript (Node.js), HTML5, CSS3, PostgreSQL Database Management.</p>
+            </div>
+            <div class="skill-card">
+                <h3>03. Creative</h3>
+                <p>Adobe Photoshop, InDesign, Graphic Design & UI/UX principles.</p>
+            </div>
+            <div class="skill-card">
+                <h3>04. Apps</h3>
+                <p>Full-stack mobile and web application development.</p>
+            </div>
+        </div>
+    </section>
+      <!-- Contact Section -->
+<section id="contact" class="section" style="max-width: 600px; margin: 0 auto;">
+    <h2 class="section-title">Get In Touch</h2>
+    <form id="contactForm" style="display: flex; flex-direction: column; gap: 15px;">
+        <input type="text" name="name" placeholder="Your Name" required 
+            style="padding: 15px; border-radius: 8px; border: 1px solid #333; background: #16161a; color: white;">
+        <input type="email" name="email" placeholder="Your Email" required 
+            style="padding: 15px; border-radius: 8px; border: 1px solid #333; background: #16161a; color: white;">
+        <textarea name="message" rows="5" placeholder="Project details..." required 
+            style="padding: 15px; border-radius: 8px; border: 1px solid #333; background: #16161a; color: white;"></textarea>
+        <button type="submit" style="background: var(--primary); color: #000; border: none; padding: 15px; border-radius: 8px; font-weight: 800; cursor: pointer;">
+            SEND MESSAGE
+        </button>
+    </form>
+    <div id="response" style="margin-top: 20px; text-align: center; color: var(--primary);"></div>
+</section>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        const data = Object.fromEntries(formData);
+        
+        const responseMsg = document.getElementById('response');
+        responseMsg.innerText = "Sending...";
+
+        try {
+            const res = await fetch('http://localhost:3000/contact', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+            if (res.ok) responseMsg.innerText = "Message sent successfully!";
+            else responseMsg.innerText = "Error sending message.";
+        } catch (err) {
+            responseMsg.innerText = "Server not found. Is your Node.js app running?";
+        }
+    });
+</script>
+
+    <footer>
+        <p>&copy; 2024 Firew Thomas | Built with Node.js & Passion</p>
+      
+
+    </footer>
+
+</body>
+</html>
